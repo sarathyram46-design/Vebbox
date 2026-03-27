@@ -1,0 +1,111 @@
+.maindiv{
+    height: 800px;
+    border: 3px solid red;
+height: 300vh;
+width: 97vw;
+display: flex;
+flex-direction: column;
+align-items: center;
+   
+}
+.navbar{
+    height: 70px;
+    width: 98%;
+    border: 1.5px solid red;
+    position: sticky;
+    top: 0px;
+    display: flex;
+    justify-content:space-between;
+ 
+}
+.logo{
+    height: 100%;
+    width: 30%;
+   
+}
+.navbar-button{
+    height: 100%;
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    font-size: 10px;
+    background-color: aqua;
+}
+.maindiv2{
+    height: 500px;
+    width: 80%;
+    border: 1px solid red;
+    display: flex;
+    justify-content: space-evenly;
+    
+
+   
+    
+}
+.structure{
+    height: 500px;
+    width: 50%;
+    /* border: 1px solid red; */
+    background-color: aquamarine;
+    
+}
+.box{
+    height: 500px;
+    width: 50%;
+    /* border: 1px solid red; */
+    background-color: rgb(255, 246, 127);
+   
+    
+}
+.box2{
+    height: 550px;
+    width: 98%;
+    border: 1.5px solid red;
+    position: sticky;
+    top: 0px;
+    display: flex;
+    justify-content:space-between;
+    
+   
+
+}
+.topic{
+    height: 100px;
+    width: 98%;
+    border: 1.5px solid red;
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items: center;
+
+}
+.continer{
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+}
+
+        .box0{
+            height: 500px;
+            width: 150px;
+            border: 1px solid red;
+        }
+        .box9{
+            height:500px;
+            width: 150px;
+            border: 1px solid red;
+        }
+        .box8{
+            height: 500px;
+            width: 150px;
+            border: 1px solid red;
+        } 
+        .box7{
+            height: 500px;
+            width: 150px;
+            border: 1px solid red;
+        } 
+
+
+
